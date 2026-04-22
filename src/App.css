@@ -1,0 +1,125 @@
+.container h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  text-align: center;
+  color: #222;
+}
+
+.student-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.student-input,
+.marks-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background: #fff;
+  color: #222;
+}
+
+.student-input::placeholder,
+.marks-input::placeholder {
+  color: #777;
+}
+
+.student-input:focus,
+.marks-input:focus {
+  outline: 2px solid #7c66e9;
+  border-color: #6668e9;
+}
+
+.student-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #332def;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.student-button:hover {
+  background: #2d1fc7;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.student-table thead th {
+  padding: 10px;
+  background: #2d2def;
+  color: #fff;
+  border: 1px solid #ddd;
+}
+
+.student-table tbody td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+  color: #222;
+}
+
+.student-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.student-table tbody tr:hover {
+  background: #f1f7ff;
+}
+
+.marks-input {
+  max-width: 90px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.status-pass,
+.status-fail {
+  font-weight: 600;
+}
+
+.status-pass {
+  color: green;
+}
+
+.status-fail {
+  color: red;
+}
+
+.summary {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+}
+
+.summary h3 {
+  margin: 0 0 10px;
+  color: #222;
+}
+
+.summary p {
+  margin: 8px 0;
+  color: #333;
+}
+
+@media (max-width: 700px) {
+  .student-button {
+    width: 100%;
+  }
+
+  .student-table thead th,
+  .student-table tbody td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
